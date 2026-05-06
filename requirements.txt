@@ -1,0 +1,12 @@
+nltk
+gensim
+scikit-learn
+matplotlib
+seaborn
+pandas
+numpy
+tabulate
+spacy
+deep-translator
+wordcloud
+colorama

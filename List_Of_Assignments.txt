@@ -1,0 +1,23 @@
+1.
+Perform tokenization (Whitespace, Punctuation-based, Treebank, Tweet, MWE)
+using NLTK library. Use porter stemmer and snowball stemmer for stemming. Use
+any technique for lemmatization.
+2 Perform bag-of-words approach (count occurrence, normalized count occurrence),
+TF-IDF on data. Create embeddings using Word2Vec
+3 Perform text cleaning, perform lemmatization (any method), remove stop words (any
+method), label encoding. Create representations using TF-IDF. Save outputs
+4
+Build a Named Entity Recognition (NER) system for extracting entities from real-
+world text such as news articles or social media data. And measure its accuracy,
+precision, recall, and F1-score.
+5 Use WordNet to identify semantic relationships such as synonymy, antonymy, and
+hypernymy in text data.
+6 Develop a Machine Translation system to translate public information content
+between English and any Indian language.
+7 Develop a text preprocessing and analysis application using NLTK for tokenization,
+POS tagging, and basic NLP tasks.
+8 Apply WordNet-based Word Sense Disambiguation to improve meaning
+interpretation in ambiguous sentences.
+9 Use appropriate algorithm and perform sentiment analysis for Indian Language.
+10 Write a better auto-complete algorithm using an N-gram model (similar models are
+used for translation, determining the author of a text, and speech recognition).
